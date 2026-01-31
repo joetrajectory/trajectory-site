@@ -75,7 +75,7 @@
       }
 
       .logo-img {
-        height: 36px;
+        height: 40px;
         width: auto;
         display: block;
       }
@@ -149,25 +149,25 @@
       }
 
       .hero-text {
-        max-width: 620px;
+        max-width: 720px;
       }
 
       .hero-visual {
         position: relative;
-        display: flex;
-        align-items: center;
-        justify-content: center;
         height: 100%;
         min-height: 400px;
+        overflow: visible;
       }
 
       .hero-graphic {
         position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 380px;
+        height: 380px;
         pointer-events: none;
-        opacity: 0.20;
+        opacity: 0.22;
       }
 
       .chip {
@@ -259,8 +259,12 @@
 
       /* Logos */
       .logos {
-        padding: 72px 56px;
+        padding: 48px 56px 56px;
         border-top: 1px solid #EAEAE8;
+      }
+
+      .logos-inner {
+        max-width: 800px;
       }
 
       .logos-label {
@@ -270,19 +274,12 @@
         letter-spacing: 0.12em;
         text-transform: uppercase;
         color: #999;
-      }
-
-      .logos-inner {
-        max-width: 700px;
-      }
-
-      .logos-inner .logos-label {
         text-align: center;
-        margin-bottom: 24px;
+        margin-bottom: 20px;
       }
 
       .logos img {
-        max-width: 700px;
+        max-width: 800px;
         width: 100%;
         height: auto;
         opacity: 0.55;
@@ -356,14 +353,8 @@
       }
 
       .problem-item {
-        padding: 24px;
-        margin: -24px;
-        border-radius: 8px;
-        transition: background 0.3s ease;
-      }
-
-      .problem-item:hover {
-        background: rgba(0, 0, 0, 0.02);
+        padding-top: 28px;
+        border-top: 1px solid #E0E0DC;
       }
 
       .problem-item h3 {
@@ -864,7 +855,7 @@
         }
 
         .logos {
-          padding: 56px 32px;
+          padding: 40px 32px 48px;
         }
 
         .divider {
@@ -974,7 +965,7 @@
         }
 
         .logos {
-          padding: 48px 24px;
+          padding: 36px 24px 40px;
         }
 
         .divider {
@@ -1105,7 +1096,7 @@
         <a href="#approach" class="nav-section">Approach</a>
         <a href="#method" class="nav-section">Method</a>
         <a href="#proof" class="nav-section">Proof</a>
-        <a href="/diagnostic" class="nav-cta">Book a Diagnostic</a>
+        <a href="/diagnostic" class="nav-cta">Book your diagnostic</a>
       </nav>
     </header>
 
@@ -1113,13 +1104,13 @@
     <section class="hero">
       <div class="hero-text">
         <span class="chip hero-fade hero-fade-1">For post-PMF B2B SaaS teams moving upmarket to enterprise.</span>
-        <h1 class="hero-fade hero-fade-2">Predictable enterprise pipeline from senior decision-makers.</h1>
+        <h1 class="hero-fade hero-fade-2">Predictable enterprise pipeline<br />from senior decision-makers.</h1>
         <p class="subhead hero-fade hero-fade-3">
-          Executive-level narrative plus a repeatable outbound engine that earns attention from the people who sign the contracts, so your team opens senior conversations in target accounts on purpose, not by accident.
+          Executive-level narrative plus a repeatable outbound engine that earns attention from the people who approve the deals.<br /><br />Move upmarket with a pipeline you can control.
         </p>
         <div class="hero-cta-group hero-fade hero-fade-4">
-          <a href="/diagnostic" class="btn">Book a Diagnostic</a>
-          <span class="proof-line">30+ enterprise-level CEOs engaged through cold outbound.</span>
+          <a href="/diagnostic" class="btn">Book your diagnostic</a>
+          <span class="proof-line">30+ enterprise CEOs engaged through cold outbound.</span>
         </div>
       </div>
       <div class="hero-visual hero-fade hero-fade-3">
@@ -1131,7 +1122,7 @@
               <stop offset="100%" stop-color="#C4785A" stop-opacity="1" />
             </linearGradient>
             <linearGradient id="fill-grad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#C4785A" stop-opacity="0.08" />
+              <stop offset="0%" stop-color="#C4785A" stop-opacity="0.04" />
               <stop offset="100%" stop-color="#C4785A" stop-opacity="0" />
             </linearGradient>
           </defs>
@@ -1153,7 +1144,7 @@
     <section class="section" id="problem">
       <div class="section-header reveal">
         <span class="section-label">The Problem</span>
-        <h2>Why most outbound never reaches the executive floor</h2>
+        <h2>Why most outbound never reaches<br class="desktop-break" /> the executive floor</h2>
         <p class="section-intro">The real risk isn't lack of activity. It's enterprise pipeline you can't control.</p>
       </div>
       <div class="problem-grid">
@@ -1187,11 +1178,11 @@
       <div class="alt-grid">
         <div class="alt-item reveal reveal-delay-1">
           <h3>Outbound agencies</h3>
-          <p>Built for volume, not altitude. Spray-and-pray sequences that never reach the executive floor. Senior buyers ignore generic outreach — and so do their gatekeepers.</p>
+          <p>Built for volume, not altitude. Spray-and-pray sequences that never reach the executive floor. Senior buyers ignore generic outreach, and so do their gatekeepers.</p>
         </div>
         <div class="alt-item reveal reveal-delay-2">
           <h3>In-house teams</h3>
-          <p>Scaling headcount before the playbook exists. Without a proven engine to scale, you burn budget on reps running trial and error — and lose quarters while the team experiments.</p>
+          <p>Scaling headcount before the playbook exists. Without a proven engine to scale, you burn budget on reps running trial and error, and lose quarters while the team experiments.</p>
         </div>
       </div>
       <p class="alt-close reveal-fade">None of these are bad in themselves. They're just incomplete without an executive-level narrative and a repeatable engine behind them.</p>
@@ -1203,19 +1194,19 @@
     <section class="section" id="approach">
       <div class="section-header reveal">
         <span class="section-label">The Approach</span>
-        <h2 style="white-space: nowrap;">Executive-level narrative meets repeatable engine</h2>
+        <h2 style="white-space: nowrap;">Board-level narrative meets repeatable engine</h2>
         <p class="section-intro">Trajectory combines boardroom-grade positioning with a durable outbound operating system. The result is predictable access to the senior decision-makers who actually sign enterprise deals.</p>
       </div>
       <div class="pillars">
         <div class="pillar reveal reveal-delay-1">
           <span class="pillar-num">01</span>
-          <h3>Executive-level narrative</h3>
+          <h3>Boardroom-level narrative</h3>
           <p>Messaging that earns respect from C-level buyers. Grounded in their priorities, not your feature list.</p>
         </div>
         <div class="pillar reveal reveal-delay-2">
           <span class="pillar-num">02</span>
-          <h3>Targeted plays for senior buyers</h3>
-          <p>Clear ICP focus, account selection and outbound angles built around executive-owned initiatives, so you reach the right people with the right story at the right time.</p>
+          <h3>Executive entry points</h3>
+          <p>Clear ICP focus, account selection and outbound angles built around executive-owned initiatives. The right people, the right story, the right time.</p>
         </div>
         <div class="pillar reveal reveal-delay-3">
           <span class="pillar-num">03</span>
@@ -1223,7 +1214,7 @@
           <p>A durable operating system for outbound: targeting, sequencing, iteration and accountability. Senior-level pipeline becomes predictable.</p>
         </div>
       </div>
-      <p class="closing-line reveal-fade">Larger, more strategic enterprise deals. Less pipeline volatility. Fewer cycles that die below the executive floor.</p>
+      <p class="closing-line reveal-fade">Larger, more strategic enterprise deals. Less pipeline volatility. Fewer deal cycles that die below the executive floor.</p>
     </section>
 
     <hr class="divider" />
@@ -1259,7 +1250,7 @@
     <!-- Fit Section -->
     <section class="section section-alt">
       <div class="section-header reveal">
-        <h2>Is Trajectory the right fit</h2>
+        <h2>Is Trajectory the right fit?</h2>
       </div>
       <div class="fit-grid">
         <div class="fit-col reveal reveal-delay-1">
@@ -1306,9 +1297,9 @@
     <!-- Final CTA -->
     <section class="final-cta">
       <div class="final-cta-inner reveal-scale">
-        <h2>Ready to change the trajectory of your business?</h2>
+        <h2>Ready to change the trajectory<br />of your business?</h2>
         <p>Book a focused 30-minute diagnostic to understand where your enterprise outbound is breaking down and what it would take to build a senior-level engine that actually moves the plan.</p>
-        <a href="/diagnostic" class="btn">Book a Diagnostic</a>
+        <a href="/diagnostic" class="btn">Book your diagnostic</a>
         <span class="reassurance">No slides, no hard sell. Just an honest assessment of fit and a clear view of your options.</span>
       </div>
     </section>
@@ -1329,7 +1320,7 @@
         </nav>
         <div class="footer-cta-col">
           <span class="footer-nav-label">Get started</span>
-          <a href="/diagnostic" class="footer-cta-link">Book a Diagnostic</a>
+          <a href="/diagnostic" class="footer-cta-link">Book your diagnostic</a>
         </div>
       </div>
       <div class="footer-bottom">
