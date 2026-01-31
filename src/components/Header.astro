@@ -1,0 +1,50 @@
+---
+/**
+ * Global Header
+ * Logo left-aligned, premium brand anchor
+ * No decoration, no effects
+ */
+---
+
+<header class="site-header">
+  <a href="/" class="logo-link">
+    <img
+      src="/images/logo.png"
+      alt="Trajectory"
+      class="logo"
+    />
+  </a>
+</header>
+
+<style>
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    padding: 20px 32px;
+    background-color: #F8F7F4;
+  }
+
+  .logo-link {
+    display: inline-block;
+    text-decoration: none;
+  }
+
+  .logo {
+    height: 34px;
+    width: auto;
+    display: block;
+  }
+
+  @media (max-width: 767px) {
+    .site-header {
+      padding: 16px 20px;
+    }
+
+    .logo {
+      height: 24px;
+    }
+  }
+</style>
