@@ -1,58 +1,127 @@
 ---
 import '../styles/global.css';
-import Header from '../components/Header.astro';
 
 interface Props {
   title: string;
   description?: string;
+  path?: string;
 }
 
 const {
   title,
-  description = 'Trajectory helps B2B SaaS companies build executive-first outbound systems that generate senior-level enterprise pipeline.'
+  description = 'Trajectory helps B2B SaaS companies build executive-first outbound systems that generate senior-level enterprise pipeline.',
+  path = ''
 } = Astro.props;
 
-const siteTitle = title === 'Home' ? 'Trajectory' : `${title} | Trajectory`;
+const siteTitle = title === 'Home' ? 'Trajectory | Enterprise Outbound' : `${title} | Trajectory`;
+const canonicalUrl = `https://trajectory.team${path}`;
 ---
 
-<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content={description} />
-
-    <!-- Fonts: IBM Plex Sans + Serif -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-
-    <!-- Page title -->
     <title>{siteTitle}</title>
-
-    <!-- Open Graph -->
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:title" content={siteTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-
-    <!-- Twitter Card -->
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content="/images/trajectory_logo_transparent_clean.png" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content={siteTitle} />
-    <meta name="twitter:description" content={description} />
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href={Astro.url.href} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <Header />
 
-    <main>
+    <a href="#main" class="skip-to-content">Skip to content</a>
+
+    <!-- Header -->
+    <header class="header">
+      <a href="/" class="logo"><img src="/images/trajectory_logo_transparent_clean.png" alt="Trajectory" class="logo-img" /></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/method">Method</a>
+        <a href="/about">About</a>
+        <a href="/diagnostic" class="nav-cta">Diagnostic</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+      <a href="/">Home</a>
+      <a href="/method">Method</a>
+      <a href="/about">About</a>
+      <a href="/diagnostic" class="mobile-cta">Diagnostic</a>
+    </nav>
+
+    <main id="main">
       <slot />
     </main>
 
-    <!-- Footer will be added here -->
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/images/trajectory_logo_transparent_clean.png" alt="Trajectory" class="footer-logo-img" />
+          <p class="footer-tagline">One conversation can change<br class="desktop-break" /> the trajectory of your business.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <span class="footer-nav-label">Navigate</span>
+          <a href="/">Home</a>
+          <a href="/method">Method</a>
+          <a href="/diagnostic">Diagnostic</a>
+          <a href="/about">About</a>
+        </nav>
+        <div class="footer-cta-col">
+          <span class="footer-nav-label">Get started</span>
+          <a href="https://meetings-eu1.hubspot.com/joe-chapman" class="footer-cta-link">Book your diagnostic</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2026 Trajectory</span>
+      </div>
+    </footer>
+
+    <script>
+      // Scroll reveal
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+      document.querySelectorAll('.reveal, .reveal-fade, .reveal-left, .reveal-scale').forEach(el => {
+        revealObserver.observe(el);
+      });
+
+      // Header scroll state
+      const header = document.querySelector('.header');
+      window.addEventListener('scroll', () => {
+        requestAnimationFrame(() => {
+          header.classList.toggle('scrolled', window.scrollY > 40);
+        });
+      }, { passive: true });
+
+      // Mobile menu toggle
+      const menuToggle = document.querySelector('.menu-toggle');
+      const mobileNav = document.querySelector('.mobile-nav');
+      menuToggle.addEventListener('click', () => {
+        menuToggle.classList.toggle('active');
+        mobileNav.classList.toggle('open');
+        const isOpen = mobileNav.classList.contains('open');
+        menuToggle.setAttribute('aria-expanded', isOpen);
+        menuToggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+      });
+    </script>
   </body>
 </html>

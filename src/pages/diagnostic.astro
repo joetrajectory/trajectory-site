@@ -1,0 +1,425 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+/**
+ * Diagnostic Page
+ */
+---
+
+<BaseLayout title="Enterprise Outbound Diagnostic" description="A focused, 30-minute diagnostic to pinpoint what is blocking senior conversations and recommend the right next step." path="/diagnostic">
+
+  <!-- Hero -->
+  <section class="diag-hero">
+    <span class="diag-hero-label hero-fade hero-fade-1">Enterprise Outbound Diagnostic</span>
+    <h1 class="hero-fade hero-fade-2">Find out what is really blocking<br class="desktop-break" /> your senior-level pipeline</h1>
+    <p class="diag-hero-sub hero-fade hero-fade-3">A focused, 30-minute diagnostic to pinpoint what is blocking senior conversations and recommend the right next step.</p>
+    <div class="diag-hero-meta hero-fade hero-fade-4">
+      <div class="diag-hero-meta-item">
+        <div class="diag-hero-meta-label">Format</div>
+        <div class="diag-hero-meta-value">Video call</div>
+      </div>
+      <div class="diag-hero-meta-item">
+        <div class="diag-hero-meta-label">Duration</div>
+        <div class="diag-hero-meta-value">30 minutes</div>
+      </div>
+      <div class="diag-hero-meta-item">
+        <div class="diag-hero-meta-label">Investment</div>
+        <div class="diag-hero-meta-value">Free</div>
+      </div>
+      <div class="diag-hero-meta-item">
+        <div class="diag-hero-meta-label">For</div>
+        <div class="diag-hero-meta-value">Post-PMF B2B SaaS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core: content left, sticky booking card right -->
+  <section class="core">
+    <div class="core-left">
+      <div class="cover-list">
+        <div class="block-label reveal-fade">What we will cover</div>
+        <div class="cover-item reveal stagger-1">Where your current pipeline comes from and how controllable it is</div>
+        <div class="cover-item reveal stagger-2">How your story lands with senior buyers today</div>
+        <div class="cover-item reveal stagger-3">Where you sit on narrative, ICP, proof and motion</div>
+        <div class="cover-item reveal stagger-4">Whether enterprise outbound is the right lever now or a later phase</div>
+      </div>
+
+      <div class="block-label reveal-fade">What you will leave with</div>
+      <div class="leave-item reveal">
+        <span class="leave-num">1</span>
+        <p class="leave-text"><strong>A go or no-go verdict</strong> An honest assessment of whether enterprise outbound is the right move right now.</p>
+      </div>
+      <div class="leave-item reveal">
+        <span class="leave-num">2</span>
+        <p class="leave-text"><strong>2–3 specific insights</strong> What is blocking senior deals: narrative, targeting, proof or motion.</p>
+      </div>
+      <div class="leave-item reveal">
+        <span class="leave-num">3</span>
+        <p class="leave-text"><strong>A clear next step</strong> A recommendation on what to do next, whether with Trajectory or not.</p>
+      </div>
+    </div>
+
+    <div class="core-right">
+      <div class="booking-card reveal">
+        <h2>Book your diagnostic</h2>
+        <p>No slides, no pitch. Just an honest conversation about where your outbound stands and what to do about it.</p>
+        <a href="https://meetings-eu1.hubspot.com/joe-chapman" class="btn diag-btn">Book your diagnostic</a>
+        <p class="booking-reassurance">Free · 30 minutes · No obligation</p>
+        <div class="booking-divider"></div>
+        <div class="booking-expects">
+          <div class="booking-expects-label">What to expect</div>
+          <div class="expect-item">Honest assessment, even if we aren't the right fit</div>
+          <div class="expect-item">Specific to your business, not a generic framework</div>
+          <div class="expect-item">Actionable clarity you can use immediately</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proof: Logo grid -->
+  <section class="diag-proof">
+    <div class="diag-proof-inner">
+      <span class="diag-proof-label reveal-fade">CEOs we've engaged through cold outbound</span>
+      <img src="/images/Logo grid transparent.png" alt="Starbucks, L'Oréal, Danone, Virgin, VINCI, Merck, Burberry" class="reveal-fade" />
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="diag-final-cta">
+    <h2 class="reveal">Ready to find out what is holding<br class="desktop-break" /> your pipeline back?</h2>
+    <p class="reveal">Book your diagnostic. It's free, it takes 30 minutes, and you leave with clarity either way.</p>
+    <a href="https://meetings-eu1.hubspot.com/joe-chapman" class="btn-inline reveal">Book your diagnostic</a>
+  </section>
+
+  <style>
+    /* ─── Extra animation delays ─── */
+    .hero-fade-4 { animation-delay: 0.55s; }
+
+    /* ─── Hero ─── */
+    .diag-hero {
+      padding: 220px 56px 0;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .diag-hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 32px;
+    }
+
+    .diag-hero-label::before {
+      content: '';
+      width: 20px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    .diag-hero h1 {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 56px;
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      margin: 0 0 32px 0;
+      max-width: 700px;
+    }
+
+    .diag-hero-sub {
+      font-size: 19px;
+      line-height: 1.7;
+      color: var(--text-secondary);
+      margin: 0 0 48px 0;
+      max-width: 560px;
+    }
+
+    .diag-hero-meta {
+      display: flex;
+      gap: 48px;
+      padding: 32px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .diag-hero-meta-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .diag-hero-meta-value {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 20px;
+      color: var(--text);
+    }
+
+    /* ─── Core content ─── */
+    .core {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 100px 56px;
+      display: grid;
+      grid-template-columns: 5fr 4fr;
+      gap: 120px;
+      align-items: start;
+    }
+
+    .block-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 32px;
+    }
+
+    .cover-list { margin-bottom: 80px; }
+
+    .cover-item {
+      padding: 20px 0;
+      border-top: 1px solid var(--border);
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    .cover-item:last-child { border-bottom: 1px solid var(--border); }
+
+    .leave-item {
+      padding: 28px 0;
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    .leave-item:last-child { border-bottom: 1px solid var(--border); }
+
+    .leave-num {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 16px;
+      color: var(--accent);
+      padding-top: 2px;
+    }
+
+    .leave-text {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    .leave-text strong {
+      display: block;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    /* Right: sticky booking card */
+    .core-right {
+      position: sticky;
+      top: 120px;
+    }
+
+    .booking-card {
+      background: #F5F4F1;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 48px 40px;
+    }
+
+    .booking-card h2 {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      margin: 0 0 16px 0;
+    }
+
+    .booking-card > p {
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+      margin: 0 0 36px 0;
+    }
+
+    .diag-btn { width: 100%; }
+
+    .booking-reassurance {
+      margin-top: 24px;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .booking-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 32px 0;
+    }
+
+    .booking-expects-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .expect-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .expect-item::before {
+      content: '';
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.6;
+      flex-shrink: 0;
+    }
+
+    /* ─── Proof: Logo grid ─── */
+    .diag-proof {
+      padding: 64px 56px 72px;
+      border-top: 1px solid var(--border);
+    }
+
+    .diag-proof-inner {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .diag-proof-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .diag-proof img {
+      max-width: 100%;
+      width: 100%;
+      height: auto;
+      opacity: 0.55;
+      filter: grayscale(100%);
+      display: block;
+    }
+
+    /* ─── Final CTA ─── */
+    .diag-final-cta {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 56px;
+      text-align: center;
+    }
+
+    .diag-final-cta h2 {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 40px;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin: 0 0 20px 0;
+    }
+
+    .diag-final-cta > p {
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--text-secondary);
+      margin: 0 0 44px 0;
+      max-width: 440px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn-inline {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 56px;
+      padding: 0 40px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #FFF;
+      background: var(--text);
+      text-decoration: none;
+      overflow: hidden;
+      transition: transform 200ms ease;
+    }
+
+    .btn-inline::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 300ms ease;
+    }
+
+    .btn-inline:hover { transform: translateY(-2px); }
+
+    .btn-inline:hover::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    /* ─── Responsive: Tablet ─── */
+    @media (max-width: 1000px) {
+      .diag-hero { padding: 160px 32px 0; }
+      .diag-hero h1 { font-size: 42px; }
+      .diag-hero-meta { gap: 32px; }
+      .core { padding: 80px 32px; grid-template-columns: 1fr; gap: 64px; }
+      .core-right { position: static; max-width: 480px; }
+      .diag-proof { padding: 48px 32px 56px; }
+      .diag-final-cta { padding: 80px 32px; }
+      .diag-final-cta h2 { font-size: 34px; }
+    }
+
+    /* ─── Responsive: Mobile ─── */
+    @media (max-width: 600px) {
+      .diag-hero { padding: 130px 24px 0; }
+      .diag-hero h1 { font-size: 34px; }
+      .diag-hero-sub { font-size: 17px; }
+      .diag-hero-meta { flex-direction: column; gap: 20px; }
+      .core { padding: 64px 24px; }
+      .cover-list { margin-bottom: 56px; }
+      .booking-card { padding: 32px 24px; }
+      .booking-card h2 { font-size: 24px; }
+      .diag-proof { padding: 40px 24px 48px; }
+      .diag-final-cta { padding: 64px 24px; }
+      .diag-final-cta h2 { font-size: 30px; }
+    }
+  </style>
+
+</BaseLayout>

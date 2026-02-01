@@ -1,0 +1,324 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+/**
+ * About Page
+ */
+---
+
+<BaseLayout title="About" description="Trajectory exists to help B2B SaaS teams earn access to power in enterprise accounts early, so they can win bigger deals and close them more reliably." path="/about">
+
+  <!-- Hero -->
+  <section class="about-hero">
+    <div class="about-hero-left">
+      <span class="about-hero-label hero-fade hero-fade-1">About Trajectory</span>
+      <h1 class="hero-fade hero-fade-2">Helping B2B SaaS teams earn access to power in enterprise accounts early</h1>
+    </div>
+    <div class="about-hero-right hero-fade hero-fade-3">
+      <p class="about-hero-intro">Most teams have a product that can win enterprise deals. What they lack is a repeatable way to start senior conversations in target accounts on purpose. Trajectory exists to close that gap.</p>
+    </div>
+  </section>
+  <div class="about-hero-divider hero-fade hero-fade-3"><div class="about-hero-divider-line"></div></div>
+
+  <!-- Founder -->
+  <section class="founder">
+    <div class="founder-aside reveal-left">
+      <img src="/images/my photo for website.jpg" alt="Joe Chapman, Founder of Trajectory" class="founder-photo" />
+      <h2 class="founder-name">Joe Chapman</h2>
+      <p class="founder-title">Founder, Trajectory.<br />Former SaaS operator. Seed to acquisition.</p>
+    </div>
+    <div class="founder-content">
+      <p class="founder-bio reveal">Nearly a decade ago, two books changed the game for Joe: <em>How to Get a Meeting with Anyone</em> and <em>The Key to the C-Suite</em>. What followed was years of learning the craft in the field, using cold outbound to personally engage CEOs and C-level executives at some of the world's largest companies.</p>
+      <p class="founder-bio reveal">He went on to lead sales development from the front, hiring, onboarding and coaching SDRs while continuing his own outreach to stay sharp in an ever-changing landscape. He has lived the full journey from seed round to acquisition and knows what it takes to build outbound systems that consistently win executive attention.</p>
+      <p class="founder-bio reveal">Today, he helps early-stage SaaS founders and CROs install the same proven, repeatable enterprise outbound engine, so they can reach their dream customers and change the trajectory of their business.</p>
+    </div>
+  </section>
+
+  <!-- Beliefs -->
+  <section class="beliefs">
+    <div class="beliefs-inner">
+      <div class="beliefs-label reveal-fade">What we believe</div>
+      <div class="beliefs-list">
+        <div class="belief-item reveal stagger-1">
+          <span class="belief-num">1</span>
+          <div class="belief-text">
+            <h3>Start at the top</h3>
+            <p>If your first touchpoint is a mid-level stakeholder, you create activity without strategic pull. Deals stay small, cycles drag, and pipeline dies to inertia. Senior access changes everything.</p>
+          </div>
+        </div>
+        <div class="belief-item reveal stagger-2">
+          <span class="belief-num">2</span>
+          <div class="belief-text">
+            <h3>Narrative before volume</h3>
+            <p>The problem is rarely activity. It's having a story worth a senior buyer's attention. Get the narrative right first, then scale.</p>
+          </div>
+        </div>
+        <div class="belief-item reveal stagger-3">
+          <span class="belief-num">3</span>
+          <div class="belief-text">
+            <h3>Prove before you build</h3>
+            <p>Every phase should earn the next. We don't scale things that haven't worked. If the evidence says stop, we say stop.</p>
+          </div>
+        </div>
+        <div class="belief-item reveal stagger-4">
+          <span class="belief-num">4</span>
+          <div class="belief-text">
+            <h3>Build to hand over</h3>
+            <p>The goal is always an engine your team can run without external dependency. If we are still here in a year, something went wrong.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="about-final-cta">
+    <h2 class="about-final-cta-headline reveal">One conversation can change the<br class="desktop-break" /> trajectory of your business.</h2>
+    <a href="https://meetings-eu1.hubspot.com/joe-chapman" class="btn reveal">Book your diagnostic</a>
+    <span class="about-final-cta-sub reveal">Free · 30 minutes · No obligation</span>
+  </section>
+
+  <style>
+    /* ─── Hero ─── */
+    .about-hero {
+      padding: 220px 56px 120px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: end;
+    }
+
+    .about-hero-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 32px;
+    }
+
+    .about-hero-label::before {
+      content: '';
+      width: 20px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    .about-hero h1 {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 52px;
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .about-hero-right { padding-bottom: 8px; }
+
+    .about-hero-intro {
+      font-size: 18px;
+      line-height: 1.75;
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: 480px;
+    }
+
+    .about-hero-divider {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 56px;
+    }
+
+    .about-hero-divider-line {
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ─── Founder ─── */
+    .founder {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 56px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .founder-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(20%);
+      border-radius: 2px;
+      margin-bottom: 28px;
+    }
+
+    .founder-name {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 400;
+      color: var(--text);
+      margin: 0 0 8px 0;
+      letter-spacing: -0.01em;
+    }
+
+    .founder-title {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .founder-bio {
+      font-size: 17px;
+      line-height: 1.85;
+      color: var(--text-secondary);
+      margin: 0 0 28px 0;
+      max-width: 560px;
+    }
+
+    .founder-bio:last-of-type { margin-bottom: 0; }
+    .founder-bio em { font-style: italic; color: var(--text); }
+
+    /* ─── Beliefs ─── */
+    .beliefs {
+      background: #F5F4F1;
+      position: relative;
+    }
+
+    .beliefs::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 56px;
+      right: 56px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--border) 100%);
+      opacity: 0.4;
+    }
+
+    .beliefs-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 56px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .beliefs-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding-top: 8px;
+    }
+
+    .belief-item {
+      padding: 32px 0;
+      border-top: 1px solid var(--border-light);
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .belief-item:last-child { border-bottom: 1px solid var(--border-light); }
+
+    .belief-num {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 16px;
+      color: var(--accent);
+      padding-top: 2px;
+    }
+
+    .belief-text h3 {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 400;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      margin: 0 0 8px 0;
+    }
+
+    .belief-text p {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: 520px;
+    }
+
+    /* ─── CTA ─── */
+    .about-final-cta {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 56px;
+      text-align: center;
+    }
+
+    .about-final-cta-headline {
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 40px;
+      font-weight: 400;
+      font-style: italic;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin: 0 0 40px 0;
+    }
+
+    .about-final-cta-sub {
+      display: block;
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* ─── Responsive: Tablet ─── */
+    @media (max-width: 1000px) {
+      .about-hero {
+        padding: 160px 32px 80px;
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .about-hero h1 { font-size: 42px; }
+      .about-hero-right { padding-bottom: 0; }
+      .about-hero-divider { padding: 0 32px; }
+      .founder { padding: 80px 32px; grid-template-columns: 240px 1fr; gap: 56px; }
+      .beliefs-inner { padding: 80px 32px; grid-template-columns: 1fr; gap: 24px; }
+      .beliefs::before { left: 32px; right: 32px; }
+      .about-final-cta { padding: 80px 32px; }
+      .about-final-cta-headline { font-size: 34px; }
+    }
+
+    /* ─── Responsive: Mobile ─── */
+    @media (max-width: 600px) {
+      .about-hero { padding: 130px 24px 64px; }
+      .about-hero h1 { font-size: 34px; }
+      .about-hero-intro { font-size: 16px; }
+      .about-hero-divider { padding: 0 24px; }
+      .founder { padding: 64px 24px; grid-template-columns: 1fr; gap: 40px; }
+      .founder-photo { max-width: 240px; }
+      .founder-name { font-size: 22px; }
+      .beliefs-inner { padding: 64px 24px; }
+      .beliefs::before { left: 24px; right: 24px; }
+      .belief-item { grid-template-columns: 1fr; gap: 0; }
+      .belief-num { margin-bottom: 4px; }
+      .belief-text h3 { font-size: 20px; }
+      .about-final-cta { padding: 64px 24px; }
+      .about-final-cta-headline { font-size: 28px; }
+    }
+  </style>
+
+</BaseLayout>
